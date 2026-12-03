@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit real passwords or JWT secrets)
+.env
+.env.*
+!.env.example
+
+# Database SQL files (kept locally only)
+database/
+
+# Runtime user uploads (keep seed food photos in uploads/seed/)
+uploads/*
+!uploads/seed/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
